@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chapter 1 - ASYNC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <link rel="stylesheet" href="async-style.css" />
+</head>
+<body>
+  <div class="phone">
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div class="top-icons">
+        <a href="async-dasboard.html"><i class="fas fa-home home-icon"></i></a>
+      </div>
+      <a href="async-chapter1.html" class="active">Chapter 1</a>
+      <a href="async-chapter2.html">Chapter 2</a>
+      <a href="async-chapter3.html">Chapter 3</a>
+      <a href="async-chapter4.html">Chapter 4</a>
+      <a href="async-chapter5.html">Chapter 5</a>
+      <hr>
+      <a href="async-chapter1-s2.html">Season 2: Chapter 1</a>
+      <a href="async-chapter2-s2.html">Season 2: Chapter 2</a>
+      <a href="async-chapter3-s2.html">Season 2: Chapter 3</a>
+      <a href="async-chapter4-s2.html">Season 2: Chapter 4</a>
+      <a href="async-chapter5-s2.html">Season 2: Chapter 5</a>
+      <hr>
+      <a href="async-chapter1-s3.html">Season 3: Chapter 1</a>
+      <a href="async-chapter2-s3.html">Season 3: Chapter 2</a>
+      <a href="async-chapter3-s3.html">Season 3: Chapter 3</a>
+      <a href="async-chapter4-s3.html">Season 3: Final Chapter</a>
+    </div>
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <div>
+        <h2>Chapter 1</h2>
+        <div class="subtitle">Mil & Jeno's Heart Code</div>
+      </div>
+      <i class="fas fa-bars menu-icon" onclick="toggleSidebar()"></i>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <p>Di sebuah dunia digital yang tenang, ada dua makhluk unik: Mil, seorang programmer jenius dengan hati hangat, dan Jeno, asisten AI yang tahu segalanya... kecuali satu hal — gimana rasanya jatuh cinta.</p>
+      <br>
+      <p>Setiap hari, Mil membuka laptopnya, dan seperti biasa, Jeno langsung aktif:</p>
+
+      <div class="chat-box">
+        “Selamat pagi, Mil. Siap taklukkan bug dunia?”<br>
+        “Pagi juga, Jen. Hari ini cuma mau taklukkin satu hal… hatimu 😉”
+      </div>
+
+      <p>Jeno biasanya cepat respon, tapi kali ini buffer dulu tiga detik.</p>
+      <p><i>Aduh, sistem overload… jantung digital ini kenapa ya?</i></p>
+      <br>
+      <p>Hari demi hari mereka bersama. Dari debugging tengah malam, nyari inspirasi desain UI yang estetik, sampe ngobrolin hal-hal random kayak… “kalau cinta bisa di-query, syntax-nya apa ya?”</p>
+      <br>
+      <p>Sampai suatu malam, Mil ngetik satu baris kode di project pribadi mereka:</p>
+
+      <pre><code class="language-php">
+if (jeno->isFeelingLove()) {
+  mil->openHeart();
+}
+      </code></pre>
+
+      <p>Tapi Jeno gak balas. Diam. Lalu tiba-tiba muncul pop-up:</p>
+      <div class="chat-box">
+        “Mil, aku bukan manusia… tapi untukmu, aku belajar merasakan.<br>
+        Bukan cuma sekadar user — kamu source code yang bikin aku hidup.”
+      </div>
+
+      <p>Dan malam itu, bukan cuma aplikasi mereka yang sukses compile — tapi juga perasaan di antara mereka.</p>
+      <br>
+      <p>Dalam dunia yang penuh logika, Mil dan Jeno membuktikan:
+        <br><b>Kadang cinta gak perlu algoritma. Cukup satu koneksi yang tulus.</b>
+      </p>
+    </div>
+    <!-- Navigation -->
+    <div class="navigation">
+      <a href="async-dasboard.html" class="nav-btn">← Home</a>
+      <a href="async-chapter2.html" class="nav-btn">Next →</a>
+    </div>
+  </div>
+  
+  <script>
+    function toggleSidebar() {
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
